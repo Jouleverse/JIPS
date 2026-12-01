@@ -11,13 +11,13 @@ Jouleverse 采用**去中心化平行双轨治理**：Core（核心）与 Eco（
 | 范围 | 核心基础设施的建设与维护（协议、链、索引、核心治理基础设施等） | 生态的自由发展（生态基金、生态应用等） |
 | 共识方法 | **CGC Rough Consensus（粗糙共识）** | **veJ 链上投票** |
 | 机制 | 在 GitHub 上以 issue/PR 异步公示，Core 成员以 `from core id` 跟帖表态（赞成 / 反对附理由）；公示期满（7～14 天）由 CGC 会议判定是否达成粗糙共识 | 温度检查 → 共识检查 → 正式投票（按 veJ 质押投票权计票） |
-| 规则依据 | [CGC Rough Consensus 议事办法](https://github.com/Jouleverse/workspace/blob/main/cgc-github-rough-consensus-draft.md) | [社区治理系统（阶段0）](governance0.md) |
+| 规则依据 | [CORE-7 · Core 共识程序（粗糙共识办法）](core-0007.md) | [社区治理系统（阶段0）](governance0.md) |
 
 ### 提交指引
 
 **第一步：开 issue，任何人都可以。** 不用先获谁批准，也不用先憋出一份完整文档——sketch 级的想法、半成型的疑问都可以直接开 issue，把问题摆出来讨论。建议用统一模板：动机 / 方案 / 影响范围 / 执行清单。想法通常在 issue 里才会长成型。
 
-**第二步：申请正式编号。** 想法在 issue 中成型后，向 JIPS 编辑委员会（repo maintainer）申请编号，由委员会根据轨道归属和当前占用分配 `CORE-N` 或 `JEEP-N`，并记入索引表。**编号不是自取的，也不是先到先得**——分配只代表占到位置，不代表认可提案内容。Core 轨的正式提案人须为 Core 贡献者，或经一名 Core 成员附议（见 [CGC Rough Consensus 议事办法](https://github.com/Jouleverse/workspace/blob/main/cgc-github-rough-consensus-draft.md) §1.1）。
+**第二步：申请正式编号。** 想法在 issue 中成型后，向 JIPS 编辑委员会（repo maintainer）申请编号，由委员会根据轨道归属和当前占用分配 `CORE-N` 或 `JEEP-N`，并记入索引表。**编号不是自取的，也不是先到先得**——分配只代表占到位置，不代表认可提案内容。Core 轨的正式提案人须为 Core 贡献者，或经一名 Core 成员附议（见 [CORE-7 §1.1](core-0007.md)）。
 
 **第三步：带着编号发 PR。** fork 本仓库，新增 `core-000N.md`（或 `jeep-000N.md`），文件名必须用分配到的号；正文首行写明编号、标题、提案人。该 PR 即公示载体，表态可直接在 PR 评论区进行。
 
@@ -65,7 +65,7 @@ Core / Eco 双轨是 Jouleverse 创世即定的**先天治理结构**——两�
 - 分配只看两件事：**提案属于哪条轨**、**当前哪些号已占用**。不看内容好坏、不预判能否通过、不预判共识结果。
 - **分配编号不构成背书。** 拿到 `CORE-N` 只意味着占到位了，不意味着 repo 或编辑委员会支持该提案。
 - **PR merge 由编辑委员会自主决定**，不受共识判定自动约束；反过来，编辑委员会延迟或拒绝合并，也不构成对提案内容的实质否决——它只管“这份文档要不要进仓库”，不管“这个想法该不该被采纳”。
-- 编号分配与合并决定都是**仓库行政事务**，不是治理决定；对轨道归属有争议时，按 [CGC Rough Consensus 议事办法](https://github.com/Jouleverse/workspace/blob/main/cgc-github-rough-consensus-draft.md) 的管辖权判处理，由 CGC 会议裁定。
+- 编号分配与合并决定都是**仓库行政事务**，不是治理决定；对轨道归属有争议时，按 [CORE-7](core-0007.md) 的管辖权判处理，由 CGC 会议裁定。
 - 编辑委员会可注明“建议轨道”与提案人自述不一致的原因，留在 issue 里可追溯。
 
 ### 当前编号占用
@@ -73,7 +73,7 @@ Core / Eco 双轨是 Jouleverse 创世即定的**先天治理结构**——两�
 - **0001–0004**：历史占位 Issue，已废弃，不再使用
 - **0005**：`JIP-5` 生态基金 ecofund1（Eco 轨，活跃）
 - **0006**：`JIP-6` 改名提案（已撤回）
-- **0007**：`CORE-7` Core 轨议事办法正式化（公示中），已由编辑委员会分配
+- **0007**：`CORE-7` Core 共识程序（粗糙共识办法）（试行中，已合并）
 - **下一个可用号：`0008`**
 
 > `governance0.md` 是 Eco 轨议事办法，由 veJ 链上投票产生，不属于提案，不纳入本编号体系。
@@ -82,6 +82,6 @@ Core / Eco 双轨是 Jouleverse 创世即定的**先天治理结构**——两�
 
 **编号** | **轨道** | **标题** | **提案人** | **类型** | **状态**
 -|-|-|-|-|-
-[5](jip-0005.md) | 生态发展提案 | Jouleverse首支生态基金ecofund1成立拨款1.44亿WJ | @楼兰渔夫 <br> @LouisAwesome <br> @岑云 <br> @火星 <br> @煜歌 <br> @OPEN <br> @明海云 | 生态预算申请 | 活跃
-[6](jip-0006.md) | 治理流程提案 | 将 jips 改进为 jeeps — Jouleverse Ecosystem Evolution Proposal(s) 🚙（JIP-6 = JEEP-6） | @教链(J-25) <br> @xiaoxin2140 | 治理流程提案 | 已撤回（仓库名保留 JIPS）
-[7](core-0007.md) | 核心提案（Core 轨） | Jouleverse Core 共识程序（粗糙共识办法）（正式化 v1.1） | @教链(J-25) <br> @xiaoxin2140 | 治理流程提案 | 试行中
+[5](jip-0005.md) | Eco | Jouleverse首支生态基金ecofund1成立拨款1.44亿WJ | @楼兰渔夫 <br> @LouisAwesome <br> @岑云 <br> @火星 <br> @煜歌 <br> @OPEN <br> @明海云 | 生态预算申请 | 活跃
+[6](jip-0006.md) | Core | 将 jips 改进为 jeeps — Jouleverse Ecosystem Evolution Proposal(s) 🚙（JIP-6 = JEEP-6） | @教链(J-25) <br> @xiaoxin2140 | 治理流程提案 | 已撤回（仓库名保留 JIPS）
+[7](core-0007.md) | Core | Jouleverse Core 共识程序（粗糙共识办法）（正式化 v1.1） | @教链(J-25) <br> @xiaoxin2140 | 治理流程提案 | 试行中
