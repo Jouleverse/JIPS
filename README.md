@@ -15,8 +15,16 @@ Jouleverse 采用**去中心化平行双轨治理**：Core（核心）与 Eco（
 
 ### 提交指引
 
-- **Core 轨提案（`CORE-N`）**：先上 [CGC 会议](https://github.com/Jouleverse/open-meetings/) 向大家阐述你的基本理念，经大家共同商议后，fork 该 repo 并发起 PR。公示期内由 Core 成员按 [CGC Rough Consensus 议事办法](https://github.com/Jouleverse/workspace/blob/main/cgc-github-rough-consensus-draft.md) 表态，CGC 会议判定是否达成粗糙共识。
-- **Eco 轨提案（`JEEP-N`）**：请参考 [社区治理系统（阶段0）](governance0.md) 的提案程序（veJ 链上投票）。
+**第一步：开 issue，任何人都可以。** 不用先获谁批准，也不用先憋出一份完整文档——sketch 级的想法、半成型的疑问都可以直接开 issue，把问题摆出来讨论。建议用统一模板：动机 / 方案 / 影响范围 / 执行清单。想法通常在 issue 里才会长成型。
+
+**第二步：成型后发 PR，取得正式编号。** fork 本仓库，新增 `CORE-N` 或 `JEEP-N` 文件并发起 PR，按[命名规范](#提案命名与编号)登记编号。Core 轨的正式提案人须为 Core 贡献者，或经一名 Core 成员附议（见 [CGC Rough Consensus 议事办法](https://github.com/Jouleverse/workspace/blob/main/cgc-github-rough-consensus-draft.md) §1.1）。
+
+**第三步：必要时再上会。** 涉及面广、背景知识门槛高、或 issue 中已出现明显分歧时，可向 [CGC 会议](https://github.com/Jouleverse/open-meetings/) 申请排期，当面阐述理念并答疑。**这不是必经步骤**——大部分提案在 GitHub 上就能走完全程，上会只在“书面沟通成本高于面对面沟通”时才值得占用会议时间。
+
+之后按轨道走各自的共识：
+
+- **Core 轨**：公示期内（≥7 天）由 Core 成员按议事办法以 `J-{CoreID} 赞成/反对` 表态，公示期满由 CGC 会议判定是否达成粗糙共识，通过后 merge 即落地。
+- **Eco 轨**：按 [社区治理系统（阶段0）](governance0.md) 的程序走，温度检查 → 共识检查 → veJ 链上投票。
 
 创建了 JIP 文档不代表它会被接受和执行。
 
