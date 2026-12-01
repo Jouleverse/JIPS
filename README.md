@@ -82,5 +82,6 @@ Core / Eco 双轨是 Jouleverse 创世即定的**先天治理结构**——两�
 
 **编号** | **轨道** | **标题** | **提案人** | **类型** | **状态**
 -|-|-|-|-|-
-[5](jip-0005.md) | Eco | Jouleverse首支生态基金ecofund1成立拨款1.44亿WJ | @楼兰渔夫 <br> @LouisAwesome <br> @岑云 <br> @火星 <br> @煜歌 <br> @OPEN <br> @明海云 | 生态预算申请 | 活跃
-[6](jip-0006.md) | Core | 将 jips 改进为 jeeps — Jouleverse Ecosystem Evolution Proposal(s) 🚙（JIP-6 = JEEP-6） | @教链(J-25) <br> @xiaoxin2140 | 治理流程提案 | 已撤回（仓库名保留 JIPS）
+[5](jip-0005.md) | 生态发展提案 | Jouleverse首支生态基金ecofund1成立拨款1.44亿WJ | @楼兰渔夫 <br> @LouisAwesome <br> @岑云 <br> @火星 <br> @煜歌 <br> @OPEN <br> @明海云 | 生态预算申请 | 活跃
+[6](jip-0006.md) | 治理流程提案 | 将 jips 改进为 jeeps — Jouleverse Ecosystem Evolution Proposal(s) 🚙（JIP-6 = JEEP-6） | @教链(J-25) <br> @xiaoxin2140 | 治理流程提案 | 已撤回（仓库名保留 JIPS）
+[7](core-0007.md) | 核心提案（Core 轨） | Jouleverse Core 共识程序（粗糙共识办法）（正式化 v1.1） | @教链(J-25) <br> @xiaoxin2140 | 治理流程提案 | 试行中
