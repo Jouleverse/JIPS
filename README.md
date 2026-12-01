@@ -1,6 +1,6 @@
 # Jouleverse Improvement Proposals - 焦耳宇宙改进提案
 
-Jouleverse 社区（含核心与生态）的任何人都可以提交 JIP（改进提案）。
+Jouleverse 社区（含核心与生态）的任何人都可以提交 JIP（改进提案）。JIP 是这类提案的**总称**；落到具体提案，Core 轨编号 `CORE-N`，Eco 轨编号 `JEEP-N`，规则见下文[提案命名与编号](#提案命名与编号)。
 
 ## 双轨共识：Core 轨与 Ecosystem 轨的共识方法不同
 
@@ -15,16 +15,50 @@ Jouleverse 采用**去中心化平行双轨治理**：Core（核心）与 Eco（
 
 ### 提交指引
 
-- **core JIP（核心提案）**：先上 [CGC 会议](https://github.com/Jouleverse/open-meetings/) 向大家阐述你的基本理念，经大家共同商议后，fork 该 repo 并发起 PR。公示期内由 Core 成员按 [CGC Rough Consensus 议事办法](https://github.com/Jouleverse/workspace/blob/main/cgc-github-rough-consensus-draft.md) 表态，CGC 会议判定是否达成粗糙共识。
-- **ecosystem JIP（生态发展提案）**：请参考 [社区治理系统（阶段0）](governance0.md) 的提案程序（veJ 链上投票）。
+- **Core 轨提案（`CORE-N`）**：先上 [CGC 会议](https://github.com/Jouleverse/open-meetings/) 向大家阐述你的基本理念，经大家共同商议后，fork 该 repo 并发起 PR。公示期内由 Core 成员按 [CGC Rough Consensus 议事办法](https://github.com/Jouleverse/workspace/blob/main/cgc-github-rough-consensus-draft.md) 表态，CGC 会议判定是否达成粗糙共识。
+- **Eco 轨提案（`JEEP-N`）**：请参考 [社区治理系统（阶段0）](governance0.md) 的提案程序（veJ 链上投票）。
 
 创建了 JIP 文档不代表它会被接受和执行。
 
 提案人应该考虑到，Jouleverse 用户的共识（参阅：[经济上的大多数](https://en.bitcoin.it/wiki/Economic_majority)）可能会最终决定同意与否。
 
+## 提案命名与编号
+
+Core / Eco 双轨是 Jouleverse 创世即定的**先天治理结构**——两轨财政来源各自锁定、共识机制互不越界。本节只是把这一既有事实落到文件名与编号上，不新增任何治理安排。
+
+### 文件命名
+
+（下表仅为格式示例，实际号码见文末[当前编号占用](#当前编号占用)与[提案索引](#提案索引)）
+
+| 轨道 | 文件名 | 正文、标题与引用写法 |
+|---|---|---|
+| Core 轨 | `core-0010.md` | `CORE-10` |
+| Eco 轨 | `jeep-0011.md` | `JEEP-11` |
+| 历史遗留 | `jip-0005.md`、`jip-0006.md` | `JIP-5`、`JIP-6` |
+
+### 编号规则
+
+1. **编号全局唯一，不按轨分段。** 无论前缀是 `jip-`、`core-` 还是 `jeep-`，同一个数字全仓库只允许出现一次：已经有了 `core-0007`，就不能再有 `jeep-0007`。编号是提案的身份，不是某一轨的计数器。
+2. **文件名小写、四位补零**（`core-0007.md`）；标题、正文与交叉引用一律用大写（`CORE-7`）。
+3. **号码作废不复用。** 撤回、未通过、被取代的提案号永不回填，避免历史引用指向另一份文件。
+4. **一个提案 = 一个文件 = 一个编号。** 不再使用「JIP-6 = JEEP-6」这类双编号写法。
+5. **编号不表示先后，也不要求按号段顺序落地。** 谁的共识先形成谁先 merge，与号码大小无关。
+6. **先占号，再动笔。** 本 README 索引表是唯一编号登记簿：立案前先看表，取当前最小可用号，并在索引表登记一行（状态从 `预留` 起）。
+7. **轨道归属看双轨对照表。** 一份文件只属于一条轨；跨轨事项拆成两个提案，不要在同一份文件里混写。
+
+### 当前编号占用
+
+- **0001–0004**：历史占位 Issue，已废弃，不再使用
+- **0005**：`JIP-5` 生态基金 ecofund1（Eco 轨，活跃）
+- **0006**：`JIP-6` 改名提案（已撤回）
+- **0007**：`CORE-7` Core 轨议事办法正式化（公示中）
+- **下一个可用号：`0008`**
+
+> `governance0.md` 是 Eco 轨议事办法，由 veJ 链上投票产生，不属于提案，不纳入本编号体系。
+
 ## 提案索引
 
-**编号** | **范围** | **标题** | **提案人** | **类型** | **状态**
+**编号** | **轨道** | **标题** | **提案人** | **类型** | **状态**
 -|-|-|-|-|-
-[5](jip-0005.md) | 生态发展提案 | Jouleverse首支生态基金ecofund1成立拨款1.44亿WJ | @楼兰渔夫 <br> @LouisAwesome <br> @岑云 <br> @火星 <br> @煜歌 <br> @OPEN <br> @明海云 | 生态预算申请 | 活跃
-[6](jip-0006.md) | 治理流程提案 | 将 jips 改进为 jeeps — Jouleverse Ecosystem Evolution Proposal(s) 🚙（JIP-6 = JEEP-6） | @教链(J-25) <br> @xiaoxin2140 | 治理流程提案 | 已撤回（仓库名保留 JIPS）
+[5](jip-0005.md) | Eco | Jouleverse首支生态基金ecofund1成立拨款1.44亿WJ | @楼兰渔夫 <br> @LouisAwesome <br> @岑云 <br> @火星 <br> @煜歌 <br> @OPEN <br> @明海云 | 生态预算申请 | 活跃
+[6](jip-0006.md) | Core | 将 jips 改进为 jeeps — Jouleverse Ecosystem Evolution Proposal(s) 🚙（JIP-6 = JEEP-6） | @教链(J-25) <br> @xiaoxin2140 | 治理流程提案 | 已撤回（仓库名保留 JIPS）
